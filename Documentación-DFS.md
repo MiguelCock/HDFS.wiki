@@ -1,4 +1,4 @@
-## Introducción 
+## 1. Introducción 
 
 ### 1.1 Definición de un Sistema Distribuido 
 
